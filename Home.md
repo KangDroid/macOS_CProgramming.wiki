@@ -16,10 +16,10 @@
 
 목차
 ----
-0. macOS: Visual Studio Code를 설치해 보기.
-1. macOS: Visual Studio Code를 사용해보기.
-2. macOS: 햇갈리는 Visual Studio vs Visual Studio Code, 선택은?
-3. 이 수업에서의 macOS의 제약 사항(필독)
+[0. macOS: Visual Studio Code를 설치해 보기.](https://github.com/KangDroid/macOS_CProgramming/wiki/0.-macOS:-Visual-Studio-Code%EB%A5%BC-%EC%84%A4%EC%B9%98%ED%95%B4-%EB%B3%B4%EA%B8%B0.)
+[1. macOS: Visual Studio Code를 사용해보기.](https://github.com/KangDroid/macOS_CProgramming/wiki/1.-macOS:-Visual-Studio-Code%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0.)
+[2. macOS: 햇갈리는 Visual Studio vs Visual Studio Code, 선택은?](https://github.com/KangDroid/macOS_CProgramming/wiki/2.-macOS:-%ED%96%87%EA%B0%88%EB%A6%AC%EB%8A%94-Visual-Studio-vs-Visual-Studio-Code,-%EC%84%A0%ED%83%9D%EC%9D%80%3F)
+[3. 이 수업에서의 macOS의 제약 사항(필독)](https://github.com/KangDroid/macOS_CProgramming/wiki/3.-%EC%9D%B4-%EC%88%98%EC%97%85%EC%97%90%EC%84%9C%EC%9D%98-macOS%EC%9D%98-%EC%A0%9C%EC%95%BD-%EC%82%AC%ED%95%AD(%ED%95%84%EB%8F%85))
 4. macOS: BootCamp + Windows 10
 5. macOS: VirtualBox + Windows 10
 6. macOS: BootCamp? VirtualBox? 어떤걸 선택해야될까요?
