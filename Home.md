@@ -12,7 +12,7 @@
 1. macOS: Visual Studio Code를 사용해보기.
 2. macOS: 햇갈리는 Visual Studio vs Visual Studio Code, 선택은?
 3. 이 수업에서의 macOS의 제약 사항(필독)
-4. macOS: BootCamp + Windows 10
+4. [macOS: BootCamp + Windows 10](https://support.apple.com/ko-kr/HT201468)
 5. macOS: VMWare + Windows 10
 6. macOS: BootCamp? VMWare? 어떤걸 선택해야될까요?
 7. 특: 리눅스를 쓰는 사람은?
