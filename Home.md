@@ -12,7 +12,6 @@
 2. 만약 저작권 침범, 이에 준하는 행위가 이 위키에 있을 경우 kangdroid@konkuk.ac.kr로 내용을 전달해주시면 보고 신속히 조치하겠습니다.
 3. 이 이외에 추가적으로 궁금한 점이나 이해가 안되는 내용이 있으면 E-Campus에 올린 연락처를 이용해 연락해 주시면 감사하겠습니다.
 4. 급하게 작성, 그리고 이러한 위키형 자료는 처음 작성해 보는 거라(무엇보다 필력이 많이 안좋아서..) 많이 서투를 수 있습니다.
-5. For English page, when time + schedule allows, I will update ASAP. If "reader" needs this information urgently or, desperately, first, reader might want to use Papago || Google Translate.
 
 목차
 ----
