@@ -8,6 +8,7 @@
 
 목차
 ----
+0. macOS: Visual Studio Code를 설치해 보기.
 1. macOS: Visual Studio Code를 사용해보기.
 2. macOS: 햇갈리는 Visual Studio vs Visual Studio Code, 선택은?
 3. macOS: BootCamp + Windows 10
