@@ -23,4 +23,4 @@
 5. [macOS: VirtualBox + Windows 10](https://github.com/KangDroid/macOS_CProgramming/wiki/5.-macOS:-VirtualBox---Windows-10)
 6. [macOS: BootCamp? VirtualBox? 어떤걸 선택해야될까요?](https://github.com/KangDroid/macOS_CProgramming/wiki/6.-macOS:-BootCamp%3F-VirtualBox%3F-%EC%96%B4%EB%96%A4%EA%B1%B8-%EC%84%A0%ED%83%9D%ED%95%B4%EC%95%BC%EB%90%A0%EA%B9%8C%EC%9A%94%3F)
 7. [ETC: Windows 10 Education 받는 법(건국대학교)](https://github.com/KangDroid/macOS_CProgramming/wiki/7.-ETC:-Windows-10-Education-%EB%B0%9B%EB%8A%94-%EB%B2%95(%EA%B1%B4%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90))
-8. [컴파일: a.out이 싫다면?](https://github.com/KangDroid/macOS_CProgramming/wiki/7.-%EC%BB%B4%ED%8C%8C%EC%9D%BC:-a.out%EC%9D%B4-%EC%8B%AB%EB%8B%A4%EB%A9%B4%3F)
+8. [컴파일: a.out이 싫다면?](https://github.com/KangDroid/macOS_CProgramming/wiki/8.-%EC%BB%B4%ED%8C%8C%EC%9D%BC:-a.out%EC%9D%B4-%EC%8B%AB%EB%8B%A4%EB%A9%B4%3F)
