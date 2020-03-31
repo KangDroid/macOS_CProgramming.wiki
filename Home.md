@@ -23,4 +23,4 @@
 4. macOS: BootCamp + Windows 10
 5. macOS: VirtualBox + Windows 10
 6. macOS: BootCamp? VirtualBox? 어떤걸 선택해야될까요?
-7. 특: 리눅스를 쓰는 사람은?
+7. 컴파일: a.out이 싫다면?
